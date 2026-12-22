@@ -1,0 +1,12 @@
+# Configuracao local: o teu equipamento e a tua calibracao
+aparelhos.json
+chromecast.json
+calibracao.txt
+
+# Registos, capturas e ficheiros de trabalho
+tmp/
+*_log.txt
+
+# Python
+__pycache__/
+*.pyc

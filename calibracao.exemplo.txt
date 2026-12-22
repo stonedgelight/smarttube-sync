@@ -1,0 +1,9 @@
+# Calibracao: um valor em milissegundos por aparelho, subtraido ao instante do play.
+# Copiar para calibracao.txt e afinar. Os nomes sao os do aparelhos.json, mais "chromecast".
+# Com um valor maior, esse aparelho recebe a ordem mais cedo.
+# Exemplo, valores a que o autor chegou no seu equipamento:
+#   telemovel=390, tv=55, projetor=-20, chromecast=20
+telemovel=0
+tv=0
+projetor=0
+chromecast=0

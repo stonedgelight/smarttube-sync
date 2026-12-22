@@ -1,0 +1,13 @@
+* text=auto
+
+# Windows: PowerShell e batch em CRLF
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Correm no sh do Android ou em Python: LF
+*.sh  text eol=lf
+*.py  text eol=lf
+
+# Teclas pre-gravadas (estruturas input_event)
+*.bin binary

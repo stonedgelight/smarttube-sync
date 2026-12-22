@@ -1,0 +1,8 @@
+{
+  "_nota": "Exemplo com os tres aparelhos em que isto foi feito. Copiar para aparelhos.json e ajustar. Os campos estao explicados no README e no sync.ps1.",
+  "aparelhos": [
+    { "modelo": "2201116SG",  "nome": "telemovel", "pacote": "org.smarttube.beta",   "play": "cmd", "pausa": "cmd" },
+    { "modelo": "MiTV_MSSP3", "nome": "tv",        "pacote": "org.smarttube.stable", "play": "raw", "pausa": "raw",   "entrada": "virtual-search", "teclaPlay": "key207_32.bin", "teclaPausa": "key201_32.bin" },
+    { "modelo": "Projector",  "nome": "projetor",  "pacote": "org.smarttube.stable", "play": "raw", "pausa": "input", "entrada": "ff200000.pwm",   "teclaPlay": "key164_32.bin" }
+  ]
+}
